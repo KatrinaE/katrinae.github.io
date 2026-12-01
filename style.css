@@ -177,7 +177,7 @@ main p, main li { overflow-wrap: break-word; } /* wrap long URLs */
 
 /* ---------- Used inside page content ---------- */
 
-/* Rows and columns: Archives, plus headings on category, tag and other pages */
+/* Rows and columns: posts/2013/03/, plus headings on category, tag and other pages */
 .row { display: flex; flex-wrap: wrap; margin: 0 -0.9375rem; }
 .columns { width: 100%; padding: 0 0.9375rem; }
 .small-2 { width: 16.66667%; }

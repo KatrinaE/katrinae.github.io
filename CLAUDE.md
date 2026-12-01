@@ -26,11 +26,12 @@ private notes here.
   `<!-- content starts -->` and `<!-- content ends -->`. Everything outside
   those comments is the shared layout.
 - Images: `images/`.
+- Redirects: `archives.html` sends visitors to the homepage. Keep it so old
+  links still work. It does not use the shared layout.
 
 ## Adding a post
 
-Copy the format of the newest entry in each file. Put new entries first, except
-where noted.
+Copy the format of the newest entry in each file. Put new entries first.
 
 1. Copy `_template.html` to `/your-post-name.html`. Replace the sample title,
    date and text. Keep the `<title>` the same as other pages unless asked.
@@ -38,8 +39,6 @@ where noted.
 2. Add the post to:
    - `index.html`
    - `author/katrina-ellison-geltman.html` (its content matches `index.html`)
-   - `archives.html`, first under its year (add the year if needed). Leave the
-     existing entries in their current order.
    - `posts/YYYY/MM/index.html`. For a new month, create it from
      `_template.html` and copy the content format from another month's page.
    - `category/<category>.html`. Use `misc` unless told otherwise. Add any new
@@ -78,8 +77,8 @@ their IDs. If the title changes, also update it everywhere the post is listed:
 
 ## Changing the menu, sidebar or footer
 
-The shared layout is repeated in every HTML file. Make the same exact
-find-and-replace in all of them, including `_template.html` and
+The shared layout is repeated in every HTML file except redirects. Make the
+same exact find-and-replace in all of them, including `_template.html` and
 `tag/.html.html` (a hidden file). The menu appears twice in each file, as
 `wide-nav` and `phone-nav`. Don't change anything between the content comments.
 Afterwards, check that every file was updated and review `git diff --stat`.
