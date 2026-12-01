@@ -26,6 +26,9 @@ private notes here.
   `<!-- content starts -->` and `<!-- content ends -->`. Everything outside
   those comments is the shared layout.
 - Images: `images/`.
+- Site icon: `favicon.svg`, `favicon.ico` and `apple-touch-icon.png`. If you
+  change one, update all three to match. Every page links to them, including
+  redirects.
 - Redirects: `archives.html` and `pages/about-me.html` send visitors to the
   homepage. Keep them so old links still work. They do not use the shared layout.
 
