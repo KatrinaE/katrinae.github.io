@@ -38,7 +38,8 @@ Copy the format of the newest entry in each file. Put new entries first.
    Escape `<`, `>` and `&` in code blocks.
 2. Add the post to:
    - `index.html`
-   - `author/katrina-ellison-geltman.html` (its content matches `index.html`)
+   - `author/katrina-ellison-geltman.html` (only its article list
+     matches `index.html`)
    - `posts/YYYY/MM/index.html`. For a new month, create it from
      `_template.html` and copy the content format from another month's page.
    - `category/<category>.html`. Use `misc` unless told otherwise. Add any new
