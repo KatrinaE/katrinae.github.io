@@ -176,7 +176,7 @@ main p, main li { overflow-wrap: break-word; } /* wrap long URLs */
 .site-footer p { margin: 0; line-height: 1.6; text-align: center; }
 .site-footer a { color: #3dc06c; }
 .site-footer a:hover { color: #4e8b1d; }
-.rc-logo { width: 0.85em; height: 1.0625em; vertical-align: baseline; }
+.rc-logo { width: 0.935em; height: 1.1475em; vertical-align: baseline; }
 
 /* ---------- Used inside page content ---------- */
 
