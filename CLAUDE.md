@@ -26,8 +26,8 @@ private notes here.
   `<!-- content starts -->` and `<!-- content ends -->`. Everything outside
   those comments is the shared layout.
 - Images: `images/`.
-- Redirects: `archives.html` sends visitors to the homepage. Keep it so old
-  links still work. It does not use the shared layout.
+- Redirects: `archives.html` and `pages/about-me.html` send visitors to the
+  homepage. Keep them so old links still work. They do not use the shared layout.
 
 ## Adding a post
 
